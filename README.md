@@ -3,16 +3,16 @@
 
 ### AutoLog
 
-![Flutter](https://img.shields.io/badge/flutter-555555?style=for-the-badge&logo=flutter&logoColor=26BEFD) ![Firebase](https://img.shields.io/badge/firebase-555555?style=for-the-badge&logo=firebase&logoColor=FFCA28) ![Em teste](https://img.shields.io/badge/em_teste-yellow?style=for-the-badge)
+![Flutter](https://img.shields.io/badge/flutter-555555?style=for-the-badge&logo=flutter&logoColor=26BEFD) ![Firebase](https://img.shields.io/badge/firebase-555555?style=for-the-badge&logo=firebase&logoColor=FFCA28) [![Google Play](https://img.shields.io/badge/google_play-publicado-3DDC84?style=for-the-badge&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=dev.paulo.autolog_app)
 
-Aplicativo mobile para controle de manutenções veiculares — histórico de serviços, troca de óleo/bateria e gastos por veículo. O objetivo foi ir além de "só fazer funcionar": aplicar Clean Arch com boas práticas, e percorrer o fluxo real de publicação em loja — identidade visual, assinatura de release, política de privacidade, monitoramento de erros em produção e teste fechado com usuários reais.
+Aplicativo mobile para controle de manutenções veiculares — histórico de serviços, troca de óleo/bateria e gastos por veículo. O objetivo foi ir além de "só fazer funcionar": aplicar Clean Architecture com boas práticas, e percorrer o fluxo real de publicação em loja — identidade visual, assinatura de release, política de privacidade, monitoramento de erros em produção, teste fechado com usuários reais e publicação na Google Play.
 
 - **Stack:** Flutter/Dart · Firebase (Auth, Firestore, Crashlytics) · flutter_bloc (Cubit) · get_it · dartz
 - **Arquitetura:** Clean Architecture em 4 camadas, Repository Pattern, isolamento de dados por usuário via regras de segurança do Firestore
 - **Testes:** unitários, widget e de repositório contra Firestore simulado (mocktail · bloc_test · fake_cloud_firestore)
-- **Status:** Desenvolvimento concluído — em teste fechado na Play Store ⏳
 
-Mais informações no readme do projeto: **[→ repositório](https://github.com/paulohm0/autolog_app)**
+**[→ Repositório](https://github.com/paulohm0/autolog_app)**<br>
+**[→ Google Play](https://play.google.com/store/apps/details?id=dev.paulo.autolog_app)**
 
 <p>
   <img src="https://github.com/user-attachments/assets/52613776-cdcf-428a-9e12-9fca6d897692" width="100" />

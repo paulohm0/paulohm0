@@ -13,8 +13,9 @@ Desenvolvedor **Spring Boot** e **Flutter**, formado em ADS e pós-graduado em E
 Em busca da primeira oportunidade profissional como desenvolvedor.<br>
 [→ LinkedIn](https://www.linkedin.com/in/paulohmo/)
 
-<h3 align="center" style="border-bottom: none; padding-bottom: 0;">Projetos em Destaque</h3>
-<hr>
+---
+
+<h3 align="center" style="border-bottom: none; padding-bottom: 0;">🗂 Projetos em Destaque</h3>
 
 ### AutoLog
 
@@ -53,11 +54,61 @@ Mais informações no readme do projeto: **[→ Repositório](https://github.com
 
 ---
 
-### 🗂️ Outros Projetos
+<h3 align="center" style="border-bottom: none; padding-bottom: 0;">🗂 Outros Projetos</h3>
 
-**Mobile:** [kinvo-mobile-test](https://github.com/paulohm0/kinvo-mobile-test) · [techtaste-app](https://github.com/paulohm0/techtaste-app) · [gok-mobile-test](https://github.com/paulohm0/gok-mobile-test) · [wemovies-mobile-test](https://github.com/paulohm0/wemovies-mobile-test) · [telemedicina-mobile-test](https://github.com/paulohm0/telemedicina-mobile-test)
+### ⚙️ Backend
 
-**Backend:** [orderflow](https://github.com/paulohm0/orderflow) · [investments-aggregator](https://github.com/paulohm0/investments-aggregator) · [latency-tracker_api](https://github.com/paulohm0/latency-tracker_api)
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/paulohm0/orderflow"><b>OrderFlow · Gestão de pedidos</b></a><br>
+      <sub>API REST de pedidos e usuários com autenticação JWT, mensageria assíncrona com RabbitMQ e eventos em tempo real para o front via SSE.</sub><br><br>
+      <code>Java 21</code> <code>Spring Boot 4</code> <code>Spring Security</code> <code>JWT</code> <code>PostgreSQL</code> <code>RabbitMQ</code> <code>Docker</code>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/paulohm0/investments-aggregator"><b>Investments Aggregator</b></a><br>
+      <sub>API de carteiras de investimento que calcula o valor total em tempo real com cotações da Brapi. Refatorada para Clean Architecture e DDD.</sub><br><br>
+      <code>Java 17</code> <code>Spring Boot 4</code> <code>OpenFeign</code> <code>MySQL</code> <code>Swagger</code> <code>DDD</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/paulohm0/latency-tracker_api"><b>Latency Tracker API</b></a><br>
+      <sub>Lê arquivos de log (.xlsx, .csv, .txt) de tempos em tempos, classifica os endpoints pelo tempo de resposta e mostra os gargalos com filtro e paginação.</sub><br><br>
+      <code>Java 21</code> <code>Spring Boot 4</code> <code>Apache POI</code> <code>Strategy</code> <code>Factory</code>
+    </td>
+    <td width="50%" valign="top"></td>
+  </tr>
+</table>
+
+### 📱 Mobile
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/paulohm0/kinvo-mobile-test"><b>Kinvo · Carteira de investimentos</b></a><br>
+      <sub>App com telas de ações, fundos e previdência consumindo API REST. Cada tela trata os estados de carregamento, erro sem internet e lista vazia.</sub><br><br>
+      <code>Flutter</code> <code>Provider</code> <code>Dio</code> <code>MVVM</code> <code>Clean Architecture</code>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/paulohm0/techtaste-app"><b>TechTaste · Delivery de comida</b></a><br>
+      <sub>Começou na Imersão Mobile da Alura e continuei sozinho: filtro por categorias, checkout que envia o resumo do pedido pelo WhatsApp e busca de restaurantes com a OpenAI.</sub><br><br>
+      <code>Flutter</code> <code>Provider</code> <code>MVVM</code> <code>OpenAI API</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/paulohm0/wemovies-mobile-test"><b>WeMovies · E-commerce de filmes</b></a><br>
+      <sub>E-commerce simplificado feito do zero, com o fluxo Home → Carrinho → Compra realizada e imagens em cache.</sub><br><br>
+      <code>Flutter</code> <code>Dio</code> <code>MVVM</code> <code>Repository Pattern</code>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/paulohm0/telemedicina-mobile-test"><b>Portal Telemedicina · Especialistas</b></a><br>
+      <sub>Lista de especialistas com tela de detalhes, navegação nomeada, tratamento de erros da API e ligação direta pelo app.</sub><br><br>
+      <code>Flutter</code> <code>Dio</code> <code>Repository Pattern</code> <code>url_launcher</code>
+    </td>
+  </tr>
+</table>
 
 <!-- badges -->
 [flutter]: https://img.shields.io/badge/flutter-555555?style=for-the-badge&logo=flutter&logoColor=26BEFD
